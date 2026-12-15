@@ -1,5 +1,5 @@
 
-　[TikTok](https://www.tiktok.com/@mozzstickszz?_r=1&_t=ZS-9C9jy08lMoA)　　◞◟　  [Instagram](https://www.instagram.com/khonshusvesssel?dmpr=MXVmMW14dm9qd2drcA==) 
+　[TikTok](https://www.tiktok.com/@mozzstickszz?_r=1&_t=ZS-9C9jy08lMoA)　　[X](https://x.com/pateopiedrass)　  [Instagram](https://www.instagram.com/khonshusvesssel?dmpr=MXVmMW14dm9qd2drcA==) 
 
 
 <a href="https://github.com/kittinan/spotify-github-profile">
